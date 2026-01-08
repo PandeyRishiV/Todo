@@ -6,4 +6,8 @@
     border-width: 10px;
     border-radius: 10px;
 
+    .title {
+        font-size: larger;
+        width: 100%;
+    }
 }
