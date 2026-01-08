@@ -8,5 +8,11 @@ export default function TodoCard() {
         type="text"
         placeholder="Start typing the title of the list.."
       />
+      <hr />
+      <div>
+        <input type="checkbox" className="checkbox" />
+        <input type="text" className="text" placeholder="Item 1" />
+      </div>
+    </div>
   );
 }
