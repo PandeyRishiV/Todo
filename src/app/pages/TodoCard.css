@@ -1,0 +1,9 @@
+.card {
+    width: 25%;
+    padding: 1.5em;
+    border-style: groove;
+    border-color: rgb(7, 121, 150);
+    border-width: 10px;
+    border-radius: 10px;
+
+}
