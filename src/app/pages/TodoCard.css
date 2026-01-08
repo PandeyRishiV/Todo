@@ -10,4 +10,13 @@
         font-size: larger;
         width: 100%;
     }
+
+    .text {
+        color: antiquewhite;
+        background: transparent;
+        background-color: transparent;
+        border: 0cm;
+        outline: 0cap;
+    }
+
 }
